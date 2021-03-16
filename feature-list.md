@@ -24,6 +24,7 @@ MVP features
 - logged in users can delete their comments
 
 ## 6. Search Bar
+- Users can search songs by name or artist
 
 ## 7. Likes
 - logged in users can like songs 
