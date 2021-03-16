@@ -36,3 +36,4 @@ MVP features
 - BONUS: playlists
 - BONUS: waveforms
 - BONUS: replying to comments
+- BONUS: live updates in search bar (suggestions)
