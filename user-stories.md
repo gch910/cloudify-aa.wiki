@@ -123,6 +123,44 @@ on this device**.
 1. **Given** that I am a **logged-in user**
    - **When** 
    - **Then**  
+
+## Song CRUD
+
+### Questions
+
+### Acceptance Criteria
+
+## Song progress bar
+
+### Questions
+
+### Acceptance Criteria
+
+## Comments
+
+### Questions
+
+### Acceptance Criteria
+
+## Search Bar
+
+### Questions
+
+### Acceptance Criteria
+
+## Likes
+
+### Questions
+
+### Acceptance Criteria
+
+## User Pages
+
+### Questions
+
+### Acceptance Criteria
+
+
 ​
 
 
