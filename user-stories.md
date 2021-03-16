@@ -126,10 +126,23 @@ on this device**.
 
 ## Song CRUD
 
-### Questions
+As a **logged-in user**, I want to create update view and delete songs I have posted via a button on the song, so that I can **hide my account information to the rest of the users
+on this device**.
+​
+### Questions (logout)
+- What will the logout route be?
+  - `/logout` redirected to `/`
+- Where will the logout button be located?
+  - In the navigation bar.
+- Will the user be logged out due to inactivity?
+  - No
+- Will logging out securely delete all authentication for the session?
+  - Yes
 
-### Acceptance Criteria
-
+### Acceptance Criteria (logout)
+1. **Given** that I am a **logged-in user**
+   - **When** 
+   - **Then**  
 ## Song progress bar
 
 ### Questions
