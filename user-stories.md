@@ -49,7 +49,7 @@ a form**, so that I can **access my private information**.
 ## Signup
 ​
 As an **unauthorized user**, I want to **be able to sign up for the website
-via a signup form**, so that I can **access favorEats**.
+via a signup form**, so that I can **access tbd**.
 ​
 ### Questions (signup)
 ​   
@@ -91,10 +91,10 @@ via a signup form**, so that I can **access favorEats**.
 ​
 ## Demo User
 ​
-As a **first-time user who just wants to demo favorEats**, I want to **be able to
+As a **first-time user who just wants to demo tbd**, I want to **be able to
 try out the site with a demo user login via a single button click on the login
-and signup form**, so that I can **access favorEats without having to go through
-the trouble of creating a new account**.
+and signup form**, so that I can **access tbd without having to go through
+the trouble of creating a new account**.at
 ​
 ### Questions (demo user)
 - Will the demo user be able to search restaurants?
