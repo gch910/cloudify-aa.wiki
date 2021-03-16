@@ -3,7 +3,7 @@
 As an **unauthorized user**(before I login), I want to **be able to login to the website via
 a form**, so that I can **access my private information**.
 ​
-### Questions
+### New account creation, login, and guest/demo login
   ​
 - Will the user enter a username or an email address to login?
   - User will login via email and password
@@ -22,7 +22,7 @@ a form**, so that I can **access my private information**.
 - Should logging in use session-based or use token-based authentication?
   - not sure yet
 ​
-### Acceptance Criteria
+### Acceptance Criteria (New account creation, login, and guest/demo login)
 ​
 1. **Given** that I'm a logged-out user and
 - **When** I'm on the `/login` route
