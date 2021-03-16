@@ -3,7 +3,7 @@
 As an **unauthorized user**(before I login), I want to **be able to login to the website via
 a form**, so that I can **access my private information**.
 ​
-### New account creation, login, and guest/demo login
+### Questions (New account creation, login, and guest/demo login)
   ​
 - Will the user enter a username or an email address to login?
   - User will login via email and password
@@ -51,7 +51,7 @@ a form**, so that I can **access my private information**.
 As an **unauthorized user**, I want to **be able to sign up for the website
 via a signup form**, so that I can **access favorEats**.
 ​
-### Questions
+### Questions (signup)
 ​   
 - Will the user enter a username and an email address to signup?
   - The user will use email and username to signup.
@@ -68,7 +68,7 @@ via a signup form**, so that I can **access favorEats**.
 - What happens if the user enters the wrong password confirmation?
   - User will be asked to re-enter password
 ​
-### Acceptance Criteria
+### Acceptance Criteria (signup)
 ​
 1. **Given** that I'm a user who has not signed up yet and
    - **When** I'm on the `/signup` route
@@ -96,7 +96,7 @@ try out the site with a demo user login via a single button click on the login
 and signup form**, so that I can **access favorEats without having to go through
 the trouble of creating a new account**.
 ​
-### Questions
+### Questions (demo user)
 - Will the demo user be able to search restaurants?
   - The demo user will be able to filter results.
 - Will the demo user be allowed to save restaurants to personal lists?
@@ -109,7 +109,7 @@ As a **logged-in user**, I want to **logout via a button on the navigation
 bar**, so that I can **hide my account information to the rest of the users
 on this device**.
 ​
-### Questions
+### Questions (logout)
 - What will the logout route be?
   - `/logout` redirected to `/`
 - Where will the logout button be located?
@@ -119,29 +119,12 @@ on this device**.
 - Will logging out securely delete all authentication for the session?
   - Yes
 
-### Acceptance Criteria
+### Acceptance Criteria (logout)
 1. **Given** that I am a **logged-in user**
    - **When** 
    - **Then**  
 ​
-## See all the Restaurants
-​
-As a **logged-in user**, I want to **see all the restaurants
-as a list on the homepage**.
 
-### Questions
-- Will the user be able to click on a restaurant to view restaurant information?
-  - Yes, the user will be taken that restaurants page.
-- What will the route be for the restaurant?
-  - `/restaurant/id`
-- Will the user be able to comment and rate the restaurant?
-  - Yes
-- Will the user be able to set visited status for the restaurant?
-  - Yes, users will be able to set ('favorite, visited, etc.)
-- Will the user be able to see personal restaurant lists on homepage?
-  - Yes
-- Will the user be able to filter restaurants?
-  - Yes
 
 
 ​
