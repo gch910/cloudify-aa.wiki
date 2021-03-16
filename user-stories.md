@@ -126,23 +126,26 @@ on this device**.
 
 ## Song CRUD
 
-As a **logged-in user**, I want to create update view and delete songs I have posted via a button on the song, so that I can **hide my account information to the rest of the users
-on this device**.
+As a **logged-in user**, I want to create, update, view, and delete songs I have posted via a button on the song. So that I can control what songs are associated with my account.
 ​
-### Questions (logout)
-- What will the logout route be?
-  - `/logout` redirected to `/`
-- Where will the logout button be located?
-  - In the navigation bar.
-- Will the user be logged out due to inactivity?
-  - No
-- Will logging out securely delete all authentication for the session?
-  - Yes
+### Questions (Song CRUD)
+- How will I be able to upload a song?
+ - Via a upload form that will accept song details and an mp3 upload.
+- How will I be able to update/delete my song?
+ - There will be an update button on the song in your user profile
+- How will I be able to view my songs?
+ - In the user profile there will be a list of songs posted by that user.
 
-### Acceptance Criteria (logout)
+### Acceptance Criteria (Song CRUD)
 1. **Given** that I am a **logged-in user**
-   - **When** 
-   - **Then**  
+   - **When** I click the upload song button on the navbar or profile page
+   - **Then**  I am able to upload an mp3 and fill out a song form to create a new song
+2. **Given** that I am a **logged-in user**
+   - **When** I navigate to my user profile
+   - **Then**  I am able to update/delete my posted songs
+3. **Given** that I am a **user**
+   - **When** I navigate to another user profile
+   - **Then**  I am able to view their songs
 ## Song progress bar
 
 ### Questions
