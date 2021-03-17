@@ -121,8 +121,8 @@ on this device**.
 
 ### Acceptance Criteria (logout)
 1. **Given** that I am a **logged-in user**
-   - **When** 
-   - **Then**  
+   - **When** I select the logout button (located within the profile menu option)
+   - **Then** I will be redirected to the homepage
 
 ## Song CRUD
 
@@ -130,11 +130,11 @@ As a **logged-in user**, I want to create, update, view, and delete songs I have
 ​
 ### Questions (Song CRUD)
 - How will I be able to upload a song?
- - Via a upload form that will accept song details and an mp3 upload.
+  - Via a upload form that will accept song details and an mp3 upload.
 - How will I be able to update/delete my song?
- - There will be an update button on the song in your user profile
+  - There will be an update button on the song in your user profile
 - How will I be able to view my songs?
- - In the user profile there will be a list of songs posted by that user.
+  - In the user profile there will be a list of songs posted by that user.
 
 ### Acceptance Criteria (Song CRUD)
 1. **Given** that I am a **logged-in user**
@@ -152,11 +152,11 @@ As a **user**, I want to listen to songs.
 ​
 ### Questions (Song progress bar)
 - How will I be able to listen to a song?
- - Via the playback button and progress bar that loads when you click on a song.
+  - Via the playback button and progress bar that loads when you click on a song.
 - How will I be able to navigate through a song?
- - Via dragging the progress bar that populates with the current song you are listening to.
+  - Via dragging the progress bar that populates with the current song you are listening to.
 - How will I be able to pause, play, skip, replay
- - There are controls that are at the bottom of the window which allow you to use these features with their respective buttons.
+  - There are controls that are at the bottom of the window which allow you to use these features with their respective buttons.
 
 ### Acceptance Criteria (Song progress bar)
 1. **Given** that I am a **user**
@@ -173,12 +173,12 @@ As a **user**, I want to listen to songs.
 As a **logged in user**, I want to post comments.
 ​
 ### Questions (Comments)
-- How will I be able to listen to a post a comment?
- - Via the comment submission form underneath the song.
+- How will I be able to post a comment?
+  - Via the comment submission form underneath the song.
 - How will I be able to view my comments?
- - It will show up as a recent comment in the comment section of the song. And it will show up in the comment section of your profile.
+  - It will show up as a recent comment in the comment section of the song. And it will show up in the comment section of your profile.
 - How will I be able to delete comments?
- - You will have the option to delete comments from the song page. Or from your comment section in your profile.
+  - You will have the option to delete comments from the song page. Or from your comment section in your profile.
 
 ### Acceptance Criteria (Comments)
 1. **Given** that I am a **logged-in user**
@@ -195,8 +195,8 @@ As a **logged in user**, I want to post comments.
 As a **user**, I want to be able to search for songs by song, artist.
 ​
 ### Questions (Search Bar)
-- How will I be able to listen to search for a song by song or artist?
- - By typing into the search bar at the top of the page
+- How will I be able to search for a song by song or artist?
+  - By typing into the search bar at the top of the page
 
 ### Acceptance Criteria (Search Bar)
 1. **Given** that I am a **user**
@@ -209,9 +209,9 @@ As a **logged-in user**, I want to be able to like songs.
 ​
 ### Questions (Likes)
 - How will I be able to like a song?
- - There will be a heart icon on the song that you are able to click to like a song
+  - There will be a heart icon on the song that you are able to click to like a song
 - How will I keep track of my liked songs?
- - Your liked songs will appear with a filled in heart on the song and have a list of them on your user page
+  - Your liked songs will appear with a filled in heart on the song and have a list of them on your user page
 
 ### Acceptance Criteria (Likes)
 1. **Given** that I like a song
@@ -227,9 +227,9 @@ As a **user**, I want to be able to view other users pages.
 ​
 ### Questions (User Pages)
 - How will I be able create a user page?
- - When you select create an account and register yourself, a user page will be created for you
+  - When you select create an account and register yourself, a user page will be created for you
 - How will I be able to view other users pages
- - When you click on a username of another user it will take you to their user page
+  - When you click on a username of another user it will take you to their user page
 
 ### Acceptance Criteria (User Pages)
 1. **Given** that I want to have a user page
