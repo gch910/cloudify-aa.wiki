@@ -33,6 +33,7 @@ MVP features
 - Users have pages with either their music or playlists
 
 ## 7. BONUS
+- BONUS: follow
 - BONUS: playlists
 - BONUS: waveforms
 - BONUS: replying to comments
