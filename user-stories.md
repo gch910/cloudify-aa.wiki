@@ -146,35 +146,98 @@ As a **logged-in user**, I want to create, update, view, and delete songs I have
 3. **Given** that I am a **user**
    - **When** I navigate to another user profile
    - **Then**  I am able to view their songs
+
 ## Song progress bar
+As a **user**, I want to listen to songs.
+​
+### Questions (Song progress bar)
+- How will I be able to listen to a song?
+ - Via the playback button and progress bar that loads when you click on a song.
+- How will I be able to navigate through a song?
+ - Via dragging the progress bar that populates with the current song you are listening to.
+- How will I be able to pause, play, skip, replay
+ - There are controls that are at the bottom of the window which allow you to use these features with their respective buttons.
 
-### Questions
-
-### Acceptance Criteria
+### Acceptance Criteria (Song progress bar)
+1. **Given** that I am a **user**
+   - **When** I click on a song
+   - **Then**  The song begins to play and the song bar controls become active for that song
+2. **Given** that I am playing a song
+   - **When** I drag the progress bar forward or backwards
+   - **Then**  It will navigate through the song
+3. **Given** that I am a playing a song
+   - **When** I hit pause, play, forward skip or replay
+   - **Then**  The song will make the appropriate action
 
 ## Comments
+As a **logged in user**, I want to post comments.
+​
+### Questions (Comments)
+- How will I be able to listen to a post a comment?
+ - Via the comment submission form underneath the song.
+- How will I be able to view my comments?
+ - It will show up as a recent comment in the comment section of the song. And it will show up in the comment section of your profile.
+- How will I be able to delete comments?
+ - You will have the option to delete comments from the song page. Or from your comment section in your profile.
 
-### Questions
-
-### Acceptance Criteria
+### Acceptance Criteria (Comments)
+1. **Given** that I am a **logged-in user**
+   - **When** I submit a comment
+   - **Then**  The the comment appears as a recent comment underneath the song
+2. **Given** that I am a **logged-in user**
+   - **When** I submit a comment
+   - **Then**  I can view the comment from underneath the song. Or from viewing all my comments on my user page
+3. **Given** that I want to delete a song
+   - **When** I click to delete my comment on the song page or my user profile
+   - **Then**  It removes the comment from my profile and the song page
 
 ## Search Bar
+As a **user**, I want to be able to search for songs by song, artist.
+​
+### Questions (Search Bar)
+- How will I be able to listen to search for a song by song or artist?
+ - By typing into the search bar at the top of the page
 
-### Questions
+### Acceptance Criteria (Search Bar)
+1. **Given** that I am a **user**
+   - **When** I type a song name or artist name in the search bar
+   - **Then**  The page will redirect to a search results page
 
-### Acceptance Criteria
 
 ## Likes
+As a **logged-in user**, I want to be able to like songs.
+​
+### Questions (Likes)
+- How will I be able to like a song?
+ - There will be a heart icon on the song that you are able to click to like a song
+- How will I keep track of my liked songs?
+ - Your liked songs will appear with a filled in heart on the song and have a list of them on your user page
 
-### Questions
-
-### Acceptance Criteria
+### Acceptance Criteria (Likes)
+1. **Given** that I like a song
+   - **When** I click the like icon on a song page
+   - **Then**  It will fill the like icon with color and add the song to your liked list
+2. **Given** that I unlike a song
+   - **When** I click the like button on a song after I have already liked it
+   - **Then** The song will become unliked and removed from your liked songs list
 
 ## User Pages
+As a **logged-in user**, I want to be able to have a user page.
+As a **user**, I want to be able to view other users pages.
+​
+### Questions (User Pages)
+- How will I be able create a user page?
+ - When you select create an account and register yourself, a user page will be created for you
+- How will I be able to view other users pages
+ - When you click on a username of another user it will take you to their user page
 
-### Questions
-
-### Acceptance Criteria
+### Acceptance Criteria (User Pages)
+1. **Given** that I want to have a user page
+   - **When** I create an account/login to my account
+   - **Then**  I will be able to view my user page
+2. **Given** that I want to view other users pages
+   - **When** I click on another users name
+   - **Then** It takes me to their profile to view
 
 
 ​
