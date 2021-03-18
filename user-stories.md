@@ -177,8 +177,10 @@ As a **logged in user**, I want to post comments.
   - Via the comment submission form underneath the song.
 - How will I be able to view my comments?
   - It will show up as a recent comment in the comment section of the song. And it will show up in the comment section of your profile.
-- How will I be able to delete comments?
+- How will I be able to delete my comments?
   - You will have the option to delete comments from the song page. Or from your comment section in your profile.
+- How will I be able to edit my comments
+  - You will have the option to edit comments from the song page.  Can also edit from comment section on your profile.
 
 ### Acceptance Criteria (Comments)
 1. **Given** that I am a **logged-in user**
@@ -190,6 +192,9 @@ As a **logged in user**, I want to post comments.
 3. **Given** that I want to delete a song
    - **When** I click to delete my comment on the song page or my user profile
    - **Then**  It removes the comment from my profile and the song page
+4. **Given** that I want to edit a song
+   - **When** I click to edit my comment on the song page or my user profile
+   - **Then**  A form is displayed to edit the comment which updates it on the song page and my profile once submitted.
 
 ## Search Bar
 As a **user**, I want to be able to search for songs by song, artist.
@@ -197,11 +202,21 @@ As a **user**, I want to be able to search for songs by song, artist.
 ### Questions (Search Bar)
 - How will I be able to search for a song by song or artist?
   - By typing into the search bar at the top of the page
+- what results will my search yield?
+  - Any songs/users that match the search will appear in the results list.
+- What happens if I search for a song that doesn't exist?
+  - I will be redirected to a page that says "Your search did not match any results"
 
 ### Acceptance Criteria (Search Bar)
 1. **Given** that I am a **user**
    - **When** I type a song name or artist name in the search bar
    - **Then**  The page will redirect to a search results page
+2. **Given** that I am a **user**
+   - **When** I am redirected to the results page after entering my search
+   - **Then** The results will include any matches
+3. **Given** that I am a **user**
+   - **When** I type a song name or artist name in the search bar that does not match any results
+   - **Then**  The page will redirect to a "not found" page
 
 
 ## Likes
