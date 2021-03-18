@@ -22,8 +22,8 @@
 | title | string | not null |
 | releaseDate | date | not null |
 | songPath | string | not null |
-| userId | integer | not null |
-| genreId | integer | not null |
+| userId | integer | not null, foreign key (users.id) |
+| genreId | integer | not null, foriegn key (genres.id) |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 
@@ -31,8 +31,8 @@
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| userId | integer | not null |
-| songId | integer | not null |
+| userId | integer | not null, foreign key (users.id) |
+| songId | integer | not null, foreign key (songs.id) |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 
@@ -49,8 +49,8 @@
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
 | content | text | not null |
-| userId | integer | not null |
-| songId | integer | not null |
+| userId | integer | not null, foreign key (users.id) |
+| songId | integer | not null, foreign key (songs.id) |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 
