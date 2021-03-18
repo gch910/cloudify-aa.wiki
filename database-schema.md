@@ -10,7 +10,6 @@
 | hashedPassword | string | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
-* unique index on email
 * User can have many songs
 * User can have many likes
 * User can have leave many comments
@@ -26,6 +25,8 @@
 | genreId | integer | not null, foriegn key (genres.id) |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
+* Songs belongs to one User
+* 
 
 ## Likes
 | Column Name | Data Type | Details |
