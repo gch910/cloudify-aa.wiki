@@ -60,6 +60,8 @@
 | songId | integer | not null, foreign key (songs.id) |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
+* Comments belongs to a User
+* Comments belongs to a Song
 
 
 
