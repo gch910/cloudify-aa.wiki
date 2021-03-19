@@ -3,8 +3,6 @@
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| firstName | string | not null |
-| lastName | string | not null |
 | username | string | not null |
 | email | string | not null, unique |
 | hashedPassword | string | not null |
